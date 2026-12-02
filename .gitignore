@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build
+.next/
+out/
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+.usayield-cms-data.json
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
+tsconfig.tsbuildinfo
